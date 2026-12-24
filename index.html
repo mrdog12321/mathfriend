@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<script>
+fetch("client.html").then((r) => r.arrayBuffer()).then((b) => {
+const page = new TextDecoder("windows-1252").decode(b);
+document.open();
+document.write(page);
+document.close();
+});
+</script>
